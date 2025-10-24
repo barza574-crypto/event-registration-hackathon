@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration Hackathon</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .logo span {
+      color: #e63946;
+    }
+    .nav a {
+      text-decoration: none;
+      color: #666;
+      margin-left: 15px;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #222;
+    }
+    .hero-text span {
+      color: #e63946;
+    }
+    .hero-text p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .hero-text button {
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .hero-text button:hover {
+      background: #c92a34;
+    }
+    .hero-img {
+      flex: 1;
+      text-align: center;
+    }
+    .hero-img img {
+      width: 200px;
+    }
+    .about, .details {
+      margin-bottom: 30px;
+    }
+    .about h2, .details h2 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+    .about p {
+      color: #555;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+    li span {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #e63946;
+    }
+
+    .date-box {
+      background: #fff5f5;
+      border: 1px solid #fbc4c4;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 30px;
+      display: flex;
+      align-items: center;
+    }
+    .date-box h3 {
+      color: #e63946;
+      margin: 0 10px 0 0;
+    }
+    .date-box p {
+      margin: 0;
+      color: #555;
+    }
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-img img {
+        width: 150px;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="navbar">
+      <div class="logo"><span>⚡</span> EVENT</div>
+      <div class="nav">
+        <a href="#">About</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Event Registration <span>Hackathon</span></h1>
+        <p>Sign up to our event and celebrate the art of technology with us.</p>
+        <button>Register Now</button>
+      </div>
+      <div class="hero-img">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" alt="event">
+      </div>
+    </div>
+    <div class="about">
+      <h2>About Event</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+         Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="date-box">
+      <h3>23</h3>
+      <div>
+        <strong>April 23, 2024</strong>
+        <p>10:00 AM - 9:00 PM</p>
+      </div>
+    </div>
+    <div class="details">
+      <h2>Event Details</h2>
+      <ul>
+        <li><span>🗓️</span> Schedule - Lorem ipsum pere ocom</li>
+        <li><span>🗣️</span> Speakers - Lorem ipsum pere ocom</li>
+        <li><span>🛠️</span> Workshops - Lorem ipsum pere ocom</li>
+        <li><span>🏆</span> Prizes - Lorem ipsum pere ocom</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
